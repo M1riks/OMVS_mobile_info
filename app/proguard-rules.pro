@@ -1,0 +1,1 @@
+# Project-specific ProGuard rules (not used while minify is disabled)
